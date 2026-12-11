@@ -4,10 +4,10 @@
   Example format only: 919876543210 (replace with your real number).
 */
 window.ACADEMY_CONFIG = {
-  academyName: "YOUR ACADEMY NAME",
-  whatsappNumber: "91XXXXXXXXXX",
-  contactNumber: "+91 XXXXX XXXXX",
-  address: "[Add your full academy address]",
+  academyName: "Hwarang Martial Arts",
+  whatsappNumber: "919700278618",
+  contactNumber: "+91 9700278618",
+  address: "[8-3-228/678/1519/14, Sriram nagar, Yousufguda]",
   googleMapsUrl: "https://www.google.com/maps",
   instagramUrl: "https://www.instagram.com/",
   facebookUrl: "https://www.facebook.com/",
