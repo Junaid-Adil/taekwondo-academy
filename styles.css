@@ -15,3 +15,16 @@
 @media(max-width:720px){.container{width:min(100% - 36px,560px)}.site-header{height:70px;padding:0 18px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#0b0b0d;padding:18px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a{padding:12px 8px;font-size:11px}.nav .nav-cta{text-align:center;margin-top:8px}.hero{min-height:720px;height:90svh;background-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(5,5,7,.94),rgba(5,5,7,.55)),linear-gradient(0deg,rgba(5,5,7,.8),transparent)}.hero-content{padding-top:70px}.hero h1{font-size:clamp(64px,16vw,95px)}.hero-tagline{font-size:16px}.hero-intro{font-size:12px;max-width:370px}.hero-note{margin-top:55px}.hero-side-label{display:none}.strip-inner{flex-wrap:wrap;gap:5px 15px}.strip-inner p{order:3;width:100%;font-size:13px}.strip-inner>span,.strip-inner>a{font-size:8px}.section{padding:75px 0}.about-grid,.schedule-grid,.achievement-inner,.contact-grid{grid-template-columns:1fr;gap:40px}.about-visual{max-width:500px}.about-visual img{height:380px}.section-heading{display:block}.section-heading>p{margin-top:18px}.section h2{font-size:60px}.program-grid{grid-template-columns:1fr 1fr}.program-card{padding:23px 18px;min-height:250px}.program-card-wide{grid-column:span 2}.schedule-section{padding:75px 0}.batch-panel{padding:23px 18px}.batch{grid-template-columns:100px 1fr 15px;gap:12px}.batch-time strong{font-size:31px}.batch-info h3{font-size:20px}.instructor-grid{grid-template-columns:1fr}.instructor-card{min-height:230px}.instructor-card img,.portrait-placeholder{min-height:230px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 150px 150px}.gallery-large{grid-column:span 2;grid-row:auto}.achievement-band{padding:70px 0}.contact-details{padding-top:0}.footer-inner{flex-wrap:wrap;gap:15px}.footer-inner>p{order:3;width:100%;margin:0}.footer-bottom{gap:10px;flex-direction:column}.floating-whatsapp{right:14px;bottom:14px;padding:11px 13px}.wa-label{display:none}}
 @media(max-width:420px){.program-grid{grid-template-columns:1fr}.program-card-wide{grid-column:auto}.program-card{min-height:220px}.batch{grid-template-columns:1fr auto}.batch-info{grid-column:1/-1;grid-row:2}.batch-arrow{grid-column:2;grid-row:1}.batch-time{grid-column:1;grid-row:1}.hero-actions{gap:8px}.btn{padding:12px 14px;font-size:9px}.instructor-card{grid-template-columns:38% 1fr}.instructor-details h3{font-size:21px}.instructor-details{padding:15px 12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Hwarang Martial Arts - Academy Logo */
+img.brand-mark {
+  width: 56px;
+  height: 56px;
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: transparent;
+  clip-path: none;
+  padding: 0;
+  border-radius: 0;
+}
