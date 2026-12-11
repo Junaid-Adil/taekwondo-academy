@@ -11,9 +11,9 @@ window.ACADEMY_CONFIG = {
   googleMapsUrl: "https://www.google.com/maps",
   instagramUrl: "https://www.instagram.com/",
   facebookUrl: "https://www.facebook.com/",
-  aboutDescription: "We welcome students of different ages and experience levels to learn the foundations of Taekwondo in a respectful, encouraging environment. Replace this text with your academy's real history, mission and approach.",
-  morningAgeGroup: "Age group to be confirmed",
-  morningLevel: "All levels / confirm with academy",
-  eveningAgeGroup: "Age group to be confirmed",
-  eveningLevel: "All levels / confirm with academy"
+  aboutDescription: "We welcome students of different ages and experience levels to learn the foundations of Taekwondo in a respectful, encouraging environment.",
+  morningAgeGroup: "Starting from 4 years",
+  morningLevel: "All levels",
+  eveningAgeGroup: "Starting from 4 years",
+  eveningLevel: "All levels"
 };
