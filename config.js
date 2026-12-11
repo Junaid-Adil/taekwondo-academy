@@ -7,13 +7,13 @@ window.ACADEMY_CONFIG = {
   academyName: "Hwarang Martial Arts",
   whatsappNumber: "919700278618",
   contactNumber: "+91 9700278618",
-  address: "[8-3-228/678/1519/14, Sriram nagar, Yousufguda]",
+  address: "8-3-228/678/1519/14, Sriram nagar, Yousufguda",
   googleMapsUrl: "https://www.google.com/maps",
   instagramUrl: "https://www.instagram.com/",
   facebookUrl: "https://www.facebook.com/",
   aboutDescription: "We welcome students of different ages and experience levels to learn the foundations of Taekwondo in a respectful, encouraging environment.",
-  morningAgeGroup: "Starting from 4 years",
+  morningAgeGroup: "Age Starting from 4 years",
   morningLevel: "All levels",
-  eveningAgeGroup: "Starting from 4 years",
+  eveningAgeGroup: "Age Starting from 4 years",
   eveningLevel: "All levels"
 };
