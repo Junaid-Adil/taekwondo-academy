@@ -4,7 +4,7 @@ A responsive, single-page academy website built with **HTML, CSS and vanilla Jav
 
 ## No backend, database or paid service
 
-- No database, server-side code, login, form processing or API.
+- No database, server-side code, login, form processing or API
 - WhatsApp uses the official `wa.me` click-to-chat link.
 - Content is stored in `index.html` and `config.js`.
 - Hosting can be completely free with GitHub Pages or Netlify's free plan.
