@@ -89,4 +89,100 @@
   };
   window.addEventListener("scroll", updateProgress, { passive: true });
   updateProgress();
+
+  // =========================================
+  // HWARANG ACADEMY - INTERACTIVE PHOTO GALLERY
+  // =========================================
+
+  const lightbox = $("#gallery-lightbox");
+
+  if (lightbox) {
+    const lightboxImage = $(".lightbox-image", lightbox);
+    const lightboxCaption = $(".lightbox-caption", lightbox);
+    const lightboxCounter = $(".lightbox-counter", lightbox);
+    const closeButton = $(".lightbox-close", lightbox);
+    const prevButton = $(".lightbox-prev", lightbox);
+    const nextButton = $(".lightbox-next", lightbox);
+
+    const galleryImages = $$(".gallery-category .gallery-item img");
+
+    let currentImageIndex = 0;
+    let previousFocus = null;
+
+    const showImage = (index) => {
+      currentImageIndex =
+        (index + galleryImages.length) % galleryImages.length;
+
+      const image = galleryImages[currentImageIndex];
+      const caption = image.closest("figure")?.querySelector("figcaption");
+
+      lightboxImage.src = image.currentSrc || image.src;
+      lightboxImage.alt = image.alt;
+      lightboxCaption.textContent = caption?.textContent || image.alt;
+      lightboxCounter.textContent =
+        `${currentImageIndex + 1} / ${galleryImages.length}`;
+    };
+
+    const openLightbox = (index) => {
+      previousFocus = document.activeElement;
+
+      showImage(index);
+
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.classList.add("lightbox-open");
+
+      closeButton.focus();
+    };
+
+    const closeLightbox = () => {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("lightbox-open");
+
+      lightboxImage.removeAttribute("src");
+
+      if (previousFocus && previousFocus.isConnected) {
+        previousFocus.focus();
+      }
+    };
+
+    const showNext = () => {
+      showImage(currentImageIndex + 1);
+    };
+
+    const showPrevious = () => {
+      showImage(currentImageIndex - 1);
+    };
+
+    galleryImages.forEach((image, index) => {
+      image.addEventListener("click", () => openLightbox(index));
+    });
+
+    closeButton.addEventListener("click", closeLightbox);
+    nextButton.addEventListener("click", showNext);
+    prevButton.addEventListener("click", showPrevious);
+
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (!lightbox.classList.contains("open")) return;
+
+      if (event.key === "Escape") {
+        closeLightbox();
+      }
+
+      if (event.key === "ArrowRight") {
+        showNext();
+      }
+
+      if (event.key === "ArrowLeft") {
+        showPrevious();
+      }
+    });
+  }
 })();
