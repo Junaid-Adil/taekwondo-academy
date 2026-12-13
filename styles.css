@@ -28,3 +28,102 @@ img.brand-mark {
   padding: 0;
   border-radius: 0;
 }
+
+/* =========================================
+   HWARANG MARTIAL ARTS - PHOTO GALLERY
+   ========================================= */
+
+/* Separate gallery categories */
+.gallery-category {
+  margin-top: 42px;
+}
+
+.gallery-category:first-of-type {
+  margin-top: 30px;
+}
+
+/* Category headings */
+.gallery-category-title {
+  color: #ffffff;
+  font-family: var(--heading);
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 22px;
+  padding-left: 14px;
+  border-left: 4px solid var(--red);
+}
+
+/* Four-column desktop gallery */
+.gallery-category .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: auto;
+  gap: 18px;
+}
+
+/* Individual photo cards */
+.gallery-category .gallery-item {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  background: #222;
+  border-radius: 8px;
+  aspect-ratio: 4 / 3;
+}
+
+/* Gallery photographs */
+.gallery-category .gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+/* Image hover effect */
+.gallery-category .gallery-item:hover img {
+  transform: scale(1.07);
+}
+
+/* Photo captions */
+.gallery-category .gallery-item figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px 12px 12px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+  .gallery-category .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+  .gallery-category {
+    margin-top: 32px;
+  }
+
+  .gallery-category .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .gallery-category .gallery-item {
+    aspect-ratio: 1 / 1;
+  }
+
+  .gallery-category-title {
+    font-size: 21px;
+  }
+}
