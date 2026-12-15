@@ -7,7 +7,7 @@ window.ACADEMY_CONFIG = {
   academyName: "Hwarang Martial Arts",
   whatsappNumber: "919700278618",
   contactNumber: "+919700278618",
-  address: "8-3-228/678/1519/14, Sriram nagar, Yousufguda, Hyderabad, Telangana-500045",
+  address: "Sriram nagar, Yousufguda, Hyderabad, Telangana-500045",
   googleMapsUrl: "https://maps.app.goo.gl/LcH9czDhnMeuw9sc9",
   instagramUrl: "https://www.instagram.com/",
   facebookUrl: "https://www.facebook.com/",
