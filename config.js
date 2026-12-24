@@ -9,7 +9,7 @@ window.ACADEMY_CONFIG = {
   contactNumber: "+919700278618",
   address: "Sriram nagar, Yousufguda, Hyderabad, Telangana-500045",
   googleMapsUrl: "https://maps.app.goo.gl/LcH9czDhnMeuw9sc9",
-  instagramUrl: "https://www.instagram.com/",
+  instagramUrl: "https://www.instagram.com/hwarang_martialarts/",
   facebookUrl: "https://www.facebook.com/",
   aboutDescription: "We welcome students of different age and experience levels to learn the foundations of Taekwondo in a respectful, encouraging environment.",
   morningAgeGroup: "Age Starting from 4 years",
